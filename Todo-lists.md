@@ -3,7 +3,8 @@
 1. Check if API is needed
 2. If needed, build APIs
 3. Write tests for APIs.
-4. Double check leaks from firebase
+4. Write wiki-documentation for API
+5. Double check leaks from firebase
 
 # ❤️ Component-building
 
