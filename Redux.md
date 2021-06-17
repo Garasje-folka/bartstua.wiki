@@ -22,7 +22,7 @@ currentUser: {
 
 ### `currentUserSelector`
 
-This selector will always return the currently signed in user. If the user is not signed in, it will return null. The user will be returned with the [predefined User type](Types.md#user). 
+This selector will always return the currently signed in user. If the user is not signed in, it will return null. The user will be returned with the [predefined User type](https://github.com/Garasje-folka/bartstua-frontend/wiki/Types#user). 
 
 
 
@@ -30,4 +30,4 @@ This selector will always return the currently signed in user. If the user is no
 
 ### `authChanged`
 
-Takes in a [user](Types.md#user)-object or null and updates the global state for currentUser. 
+Takes in a [user](https://github.com/Garasje-folka/bartstua-frontend/wiki/Types#user)-object or null and updates the global state for currentUser. 
