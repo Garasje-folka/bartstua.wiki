@@ -12,7 +12,7 @@ All routings are defined in `/src/router/routings.ts`. To add a new route, add a
 
 #### Routing-object
 
-```json
+```js
 Routing {
   path: string, // Routing path (url)
   component: React.ComponentType<any>, // Page-component
@@ -23,7 +23,7 @@ Routing {
 
 #### GuardType
 
-``` json
+``` js
 GuardType {
   VERIFICATION_CHECK, // Returns if user is verfied or not
   SIGN_IN_CHECK, // Returns if user is signed in

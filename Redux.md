@@ -6,7 +6,7 @@ The structure can also be viewed live with [Redux Dev Tools](https://github.com/
 
 ### Example
 
-```json
+```js
 currentUser: {
   data: null,
   status: {
