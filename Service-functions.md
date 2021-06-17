@@ -1,5 +1,3 @@
-
-# Service functions
 * [User Management](#user-management)
 ## User Management
 

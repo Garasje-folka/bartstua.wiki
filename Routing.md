@@ -1,5 +1,3 @@
-# Routing
-
 ## Practical info
 
 ### Creating a page component

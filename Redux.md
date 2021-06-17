@@ -1,5 +1,3 @@
-# Redux
-
 ## Structure
 
 The structure can also be viewed live with [Redux Dev Tools](https://github.com/zalmoxisus/redux-devtools-extension) ([Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd), [Firefox](https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/)). 
