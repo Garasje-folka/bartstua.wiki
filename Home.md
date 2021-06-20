@@ -2,7 +2,7 @@ Welcome to the bartstua-frontend wiki!
 
 **Quick links:**
 
-- [Development Environment](https://github.com/Garasje-folka/bartstua-frontend/wiki/Environment)
+- [Development Environment](https://github.com/Garasje-folka/bartstua-frontend/wiki/Development-Environment)
 - [Redux](https://github.com/Garasje-folka/bartstua-frontend/wiki/Redux)
 - [Routing](https://github.com/Garasje-folka/bartstua-frontend/wiki/Routing)
 - [Service-functions](https://github.com/Garasje-folka/bartstua-frontend/wiki/Service-functions)
