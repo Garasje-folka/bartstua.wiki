@@ -1,4 +1,4 @@
-|This is an overview of the different collections in our firestore database.
+This is an overview of the different collections in our firestore database.
 
 ## Reservations
 
