@@ -1,1 +1,1 @@
-![booking process diagram](docs/booking-process-diagram.png)
+![booking process diagram](media/booking-process-diagram.png)
