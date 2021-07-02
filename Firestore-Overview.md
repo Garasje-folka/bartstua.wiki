@@ -33,4 +33,4 @@ Contains information about all the events. NOTE that an event document is not ad
 #### Document format
 
 - `date`: The time of the event
-- `spacesTaken`: The number of spaces taken for the event. This number can be no more than 10. NOTE that this number should always match the sum of booking and reservation spaces for the event..
+- `spacesTaken`: The number of spaces taken for the event. This number can be no more than 10. NOTE that this number should always match the sum of booking and reservation spaces for the event
