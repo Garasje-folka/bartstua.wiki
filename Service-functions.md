@@ -111,3 +111,8 @@ None
 #### Description
 
 Creates an anonymous account that gets signed in. This updates the currentUser redux state if it was successful. It does not create a new account if an anonymous user is already signed in.
+
+#### Errors
+
+- `ERROR_UNSUPPORTED_OPERATION`: The operation is not supported by backend.
+- `ERROR_UNKNOWN`: Unknown error. Most likely something not working properly.
